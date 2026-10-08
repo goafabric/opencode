@@ -13,7 +13,7 @@ curl http://localhost:11434/v1/systemone -d '{
 "criteria": {"gemma4": "Small model", "kimi-k3": "Large model"}
 }
 }
-}'
+}' | jq .
            
 # lunch
 
